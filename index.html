@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Data Analyst</title>
+<meta name="claude:search" content="A bilingual French and English portfolio website for an entry-level data analyst studying AI and IoT. Visitors browse ten case studies built with Power BI, SQL, Python and Excel, filter them by tool and open each one as a full case study. Dark plum design with an animated hero where noisy sensor signals turn into clean lines and bars.">
+<meta name="description" content="Portfolio de data analyst : 10 études de cas sur données publiques réelles avec Power BI, SQL, Python et Excel. Master IA et IoT, Université Jean Monnet. Recherche un stage de fin d'études.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Portfolio Data Analyst · Power BI, SQL, Python, Excel">
+<meta property="og:description" content="10 études de cas sur données publiques réelles. Master IA et IoT, Université Jean Monnet, Saint-Étienne.">
+<meta name="theme-color" content="#1a0f1f">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#projets" data-i18n="skip">Aller aux projets</a>
+
+<nav class="nav" aria-label="Navigation principale">
+  <a class="brand" href="#top"><span class="mono" data-p="initials">PN</span><span class="brand-name" data-p="name">Prénom Nom</span></a>
+  <div class="links">
+    <a href="#projets" data-i18n="nav.projects">Projets</a>
+    <a href="#competences" data-i18n="nav.skills">Compétences</a>
+    <a href="#methode" data-i18n="nav.method">Méthode</a>
+    <a href="#parcours" data-i18n="nav.path">Parcours</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
+  </div>
+  <div class="lang" role="group" aria-label="Langue / Language">
+    <button type="button" id="lang-fr" data-lang="fr" aria-pressed="true">FR</button>
+    <button type="button" id="lang-en" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <canvas id="signal" aria-hidden="true"></canvas>
+  <div class="stages" aria-hidden="true">
+    <span data-i18n="stage.raw">Signal brut</span><span data-i18n="stage.clean">Nettoyage</span><span data-i18n="stage.model">Analyse</span><span data-i18n="stage.decide">Décision</span>
+  </div>
+  <div class="hero-in">
+    <div class="who">
+      <img class="photo" id="hero-photo" src="assets/img/photo.jpg" alt="" width="88" height="88">
+      <div>
+        <p class="role" data-i18n="hero.role">Data Analyst · IA et IoT</p>
+        <p class="avail"><span class="dot"></span><span data-p="stage1">Stage de M1 : avril – sept. 2027</span><span class="sep"> · </span><span data-p="stage2">Stage de fin d'études : dès janv. 2028</span></p>
+      </div>
+    </div>
+    <h1 class="name" data-p="name">Prénom Nom</h1>
+    <p class="thesis" data-i18n="hero.thesis">Les systèmes cyber-physiques produisent des flux de données continus. Je les transforme en décisions claires, avec Power BI, SQL, Python et Excel.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projets" data-i18n="hero.cta1">Voir les 10 études de cas</a>
+      <a class="btn" id="cv-hero" href="assets/cv/CV-FR.pdf" data-i18n="hero.cta2">Télécharger mon CV</a>
+    </div>
+  </div>
+</header>
+
+<section class="facts band" aria-labelledby="facts-h">
+  <h2 id="facts-h" class="vh" data-i18n="facts.h">En bref</h2>
+  <dl class="fact-row">
+    <div><dt data-i18n="facts.look">Je cherche</dt><dd data-i18n="facts.lookv">Stage data analyst ou BI, convention de stage fournie</dd></div>
+    <div><dt data-i18n="facts.when">Disponibilité</dt><dd><span data-p="stage1">Stage de M1 : avril – sept. 2027</span><br><span data-p="stage2">Stage de fin d'études : dès janv. 2028</span></dd></div>
+    <div><dt data-i18n="facts.where">Lieu</dt><dd data-p="city">Saint-Étienne</dd></div>
+    <div><dt data-i18n="facts.school">Formation</dt><dd data-i18n="facts.schoolv">Master Informatique CPS² (IA et IoT), Université Jean Monnet</dd></div>
+    <div><dt data-i18n="facts.cloud">Cloud</dt><dd data-i18n="facts.cloudv">Certifié Microsoft Azure et AWS</dd></div>
+    <div><dt data-i18n="facts.lang">Langues</dt><dd id="facts-lang">Français, anglais</dd></div>
+  </dl>
+</section>
+
+<main>
+  <section class="band" id="projets" aria-labelledby="proj-h">
+    <div class="head">
+      <h2 id="proj-h" data-i18n="proj.h">Dix études de cas sur des données publiques réelles</h2>
+      <p class="lede" data-i18n="proj.lede">Chaque projet part d'une question métier, documente ses données et ses limites, et se termine par une recommandation. Ouvrez une carte pour lire l'étude complète.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filtrer par outil" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="band alt" id="competences" aria-labelledby="sk-h">
+    <div class="head">
+      <h2 id="sk-h" data-i18n="sk.h">Compétences, avec la preuve</h2>
+      <p class="lede" data-i18n="sk.lede">Chaque compétence renvoie aux projets où elle est utilisée.</p>
+    </div>
+    <div class="skills" id="skills"></div>
+  </section>
+
+  <section class="band" id="methode" aria-labelledby="me-h">
+    <div class="head">
+      <h2 id="me-h" data-i18n="me.h">Ma méthode, du besoin à la décision</h2>
+      <p class="lede" data-i18n="me.lede">Les mêmes cinq étapes dans chaque projet, pour que le résultat soit juste et utile.</p>
+    </div>
+    <ol class="pipe" id="pipe"></ol>
+    <div class="checks">
+      <h3 data-i18n="me.checks">Ce que je vérifie avant de livrer un chiffre</h3>
+      <ul id="checks"></ul>
+    </div>
+  </section>
+
+  <section class="band alt" id="parcours" aria-labelledby="pa-h">
+    <div class="about">
+      <img class="photo big" id="about-photo" src="assets/img/photo.jpg" alt="" width="220" height="220">
+      <div class="about-txt">
+        <h2 id="pa-h" data-i18n="pa.h">Pourquoi la donnée</h2>
+        <p data-i18n="pa.p1">Mon master porte sur les systèmes cyber-physiques : capteurs, objets connectés, réseaux électriques, usines. Ces systèmes produisent des données en continu, souvent bruitées et incomplètes. Ce qui m'intéresse, c'est l'étape d'après : nettoyer ces données, les analyser et en tirer une décision qu'un responsable peut appliquer.</p>
+        <p data-i18n="pa.p2">Mon expérience en cloud et réseau me donne un avantage : je sais où vivent les données en entreprise et comment elles circulent. Mes certifications Azure et AWS me servent aujourd'hui à faire de l'analyse dans le cloud, de la collecte au tableau de bord.</p>
+      </div>
+    </div>
+    <div class="cols">
+      <div><h3 data-i18n="pa.edu">Formation</h3><ul class="tl" id="edu"></ul></div>
+      <div><h3 data-i18n="pa.exp">Expérience</h3><ul class="tl" id="exp"></ul></div>
+      <div><h3 data-i18n="pa.cert">Certifications</h3><ul class="tl" id="cert"></ul><h3 data-i18n="pa.lang">Langues</h3><ul class="plain" id="langs"></ul></div>
+    </div>
+  </section>
+
+  <section class="band contact" id="contact" aria-labelledby="co-h">
+    <h2 id="co-h" data-i18n="co.h">Parlons de votre prochain projet data</h2>
+    <p class="lede" data-i18n="co.lede">Disponible pour un stage de M1 (avril – septembre 2027), puis un stage de fin d'études (dès janvier 2028). Je réponds sous 24 heures.</p>
+    <div class="mail">
+      <a id="mail-link" href="#" class="mail-addr" data-p="email">prenom.nom@email.com</a>
+      <button type="button" class="btn small" id="copy-mail" data-i18n="co.copy">Copier l'adresse</button>
+      <span class="copied" id="copied" role="status" aria-live="polite"></span>
+    </div>
+    <div class="cta">
+      <a class="btn" id="li-link" href="#" data-i18n="co.li">LinkedIn</a>
+      <a class="btn" id="gh-link" href="#" data-i18n="co.gh">GitHub</a>
+      <a class="btn primary" id="cv-link" href="assets/cv/CV-FR.pdf" data-i18n="co.cv">CV (PDF)</a>
+    </div>
+    <p class="phone" data-p="phone"></p>
+  </section>
+</main>
+
+<footer class="foot band">
+  <p data-i18n="foot.p">Toutes les données utilisées sont publiques et citées dans chaque étude de cas. Site statique, sans cookies ni suivi.</p>
+  <p>© <span id="year"></span> <span data-p="name">Prénom Nom</span></p>
+</footer>
+
+<dialog id="case" aria-labelledby="case-title">
+  <div class="case-in" id="case-body"></div>
+</dialog>
+
+<div class="draftbar" id="draftbar" hidden></div>
+
+<script src="assets/js/content.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
