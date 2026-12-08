@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Portfolio Data Analyst</title>
-<meta name="claude:search" content="A bilingual French and English portfolio website for an entry-level data analyst studying AI and IoT. Visitors browse ten case studies built with Power BI, SQL, Python and Excel, filter them by tool and open each one as a full case study. Dark plum design with an animated hero where noisy sensor signals turn into clean lines and bars.">
-<meta name="description" content="Portfolio de data analyst : 10 études de cas sur données publiques réelles avec Power BI, SQL, Python et Excel. Master IA et IoT, Université Jean Monnet. Recherche un stage de fin d'études.">
+<title>Portfolio Data &amp; Business Analyst</title>
+<meta name="claude:search" content="A bilingual French and English portfolio website for an entry-level data and business analyst. Visitors browse ten case studies built with Power BI, SQL, Python and Excel, filter them by tool and open each one as a full case study. Dark plum design with an animated hero where noisy raw data turns into clean lines and bars.">
+<meta name="description" content="Portfolio de data et business analyst : 10 études de cas sur données publiques réelles avec Power BI, SQL, Python et Excel. Recherche un stage en France ou en Europe (avril 2027, puis janvier 2028).">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Portfolio Data Analyst · Power BI, SQL, Python, Excel">
-<meta property="og:description" content="10 études de cas sur données publiques réelles. Master IA et IoT, Université Jean Monnet, Saint-Étienne.">
+<meta property="og:title" content="Portfolio Data &amp; Business Analyst · Power BI, SQL, Python, Excel">
+<meta property="og:description" content="10 études de cas sur données publiques réelles : commerce, immobilier, transport, énergie, industrie.">
 <meta name="theme-color" content="#1a0f1f">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -37,18 +37,18 @@
 <header class="hero" id="top">
   <canvas id="signal" aria-hidden="true"></canvas>
   <div class="stages" aria-hidden="true">
-    <span data-i18n="stage.raw">Signal brut</span><span data-i18n="stage.clean">Nettoyage</span><span data-i18n="stage.model">Analyse</span><span data-i18n="stage.decide">Décision</span>
+    <span data-i18n="stage.raw">Données brutes</span><span data-i18n="stage.clean">Nettoyage</span><span data-i18n="stage.model">Analyse</span><span data-i18n="stage.decide">Décision</span>
   </div>
   <div class="hero-in">
     <div class="who">
       <img class="photo" id="hero-photo" src="assets/img/photo.jpg" alt="" width="88" height="88">
       <div>
-        <p class="role" data-i18n="hero.role">Data Analyst · IA et IoT</p>
+        <p class="role" data-i18n="hero.role">Data &amp; Business Analyst</p>
         <p class="avail"><span class="dot"></span><span data-p="stage1">Stage de M1 : avril – sept. 2027</span><span class="sep"> · </span><span data-p="stage2">Stage de fin d'études : dès janv. 2028</span></p>
       </div>
     </div>
     <h1 class="name" data-p="name">Prénom Nom</h1>
-    <p class="thesis" data-i18n="hero.thesis">Les systèmes cyber-physiques produisent des flux de données continus. Je les transforme en décisions claires, avec Power BI, SQL, Python et Excel.</p>
+    <p class="thesis" data-i18n="hero.thesis">Je pars d'une question métier, je fiabilise les chiffres et je livre une décision claire : tableau de bord, analyse ou recommandation, avec Power BI, SQL, Python et Excel.</p>
     <div class="cta">
       <a class="btn primary" href="#projets" data-i18n="hero.cta1">Voir les 10 études de cas</a>
       <a class="btn" id="cv-hero" href="assets/cv/CV-FR.pdf" data-i18n="hero.cta2">Télécharger mon CV</a>
@@ -59,10 +59,10 @@
 <section class="facts band" aria-labelledby="facts-h">
   <h2 id="facts-h" class="vh" data-i18n="facts.h">En bref</h2>
   <dl class="fact-row">
-    <div><dt data-i18n="facts.look">Je cherche</dt><dd data-i18n="facts.lookv">Stage data analyst ou BI, convention de stage fournie</dd></div>
+    <div><dt data-i18n="facts.look">Je cherche</dt><dd data-i18n="facts.lookv">Stage data analyst, business analyst ou BI, convention de stage fournie</dd></div>
     <div><dt data-i18n="facts.when">Disponibilité</dt><dd><span data-p="stage1">Stage de M1 : avril – sept. 2027</span><br><span data-p="stage2">Stage de fin d'études : dès janv. 2028</span></dd></div>
-    <div><dt data-i18n="facts.where">Lieu</dt><dd data-p="city">Saint-Étienne</dd></div>
-    <div><dt data-i18n="facts.school">Formation</dt><dd data-i18n="facts.schoolv">Master Informatique CPS² (IA et IoT), Université Jean Monnet</dd></div>
+    <div><dt data-i18n="facts.where">Lieu</dt><dd data-p="city">Basé à Saint-Étienne (France), mobile dans toute l'Europe</dd></div>
+    <div><dt data-i18n="facts.school">Formation</dt><dd data-i18n="facts.schoolv">Master Informatique (IA et IoT), Université Jean Monnet</dd></div>
     <div><dt data-i18n="facts.cloud">Cloud</dt><dd data-i18n="facts.cloudv">Certifié Microsoft Azure et AWS</dd></div>
     <div><dt data-i18n="facts.lang">Langues</dt><dd id="facts-lang">Français, anglais</dd></div>
   </dl>
@@ -102,9 +102,9 @@
     <div class="about">
       <img class="photo big" id="about-photo" src="assets/img/photo.jpg" alt="" width="220" height="220">
       <div class="about-txt">
-        <h2 id="pa-h" data-i18n="pa.h">Pourquoi la donnée</h2>
-        <p data-i18n="pa.p1">Mon master porte sur les systèmes cyber-physiques : capteurs, objets connectés, réseaux électriques, usines. Ces systèmes produisent des données en continu, souvent bruitées et incomplètes. Ce qui m'intéresse, c'est l'étape d'après : nettoyer ces données, les analyser et en tirer une décision qu'un responsable peut appliquer.</p>
-        <p data-i18n="pa.p2">Mon expérience en cloud et réseau me donne un avantage : je sais où vivent les données en entreprise et comment elles circulent. Mes certifications Azure et AWS me servent aujourd'hui à faire de l'analyse dans le cloud, de la collecte au tableau de bord.</p>
+        <h2 id="pa-h" data-i18n="pa.h">Pourquoi l'analyse de données</h2>
+        <p data-i18n="pa.p1">Ce qui me motive, c'est le moment où un chiffre change une décision : quels clients relancer, quel produit mettre en avant, où envoyer une équipe. Je pars toujours de la question métier, puis je trouve les données, je les nettoie, je les analyse et je présente le résultat pour qu'un responsable puisse agir. Mes projets couvrent le commerce, l'immobilier, le transport, l'énergie et l'industrie.</p>
+        <p data-i18n="pa.p2">Mon parcours m'a appris d'où viennent les données : ingénieur électronicien de formation, développeur mobile, puis ingénieur infrastructure cloud. Mon master en IA et IoT et mes certifications Azure et AWS complètent ce socle.</p>
       </div>
     </div>
     <div class="cols">

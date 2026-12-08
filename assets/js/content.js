@@ -13,6 +13,8 @@
 window.SITE = {
   draft: true,           // true = surligne les champs à compléter. Mettre false avant publication.
   hideUnfinished: false, // true = masque les projets dont done = false.
+  // ordre d'affichage des projets / display order of the projects
+  order: ["retail", "olist", "tgv", "dvf", "carburant", "accidents", "velib", "eco2mix", "maintenance", "air"],
 
   profile: {
     name: "Chukwuemeka Okwor",
@@ -23,7 +25,7 @@ window.SITE = {
     linkedin: "https://www.linkedin.com/in/okworchukwuemeka",
     github: "TODO:https://github.com/votre-compte",
     cv: { fr: "assets/cv/CV-FR.pdf", en: "assets/cv/CV-EN.pdf" }, // déposez vos PDF ici
-    city: { fr: "Saint-Étienne, mobile dans toute la France", en: "Saint-Étienne, open to relocate anywhere in France" },
+    city: { fr: "Basé à Saint-Étienne (France), mobile dans toute l'Europe", en: "Based in Saint-Étienne, France, open to relocating across Europe" },
     // deux stages recherchés / two internships sought
     stage1: { fr: "Stage de M1 : avril – sept.\u00a02027", en: "M1 internship: Apr – Sep\u00a02027" },
     stage2: { fr: "Stage de fin d'études : dès janv.\u00a02028", en: "End-of-studies internship: from Jan\u00a02028" },
@@ -570,12 +572,12 @@ window.SITE = {
   ],
 
   skills: [
+    { tool: "biz", name: { fr: "Analyse métier", en: "Business analysis" }, items: { fr: ["Traduire une question métier en indicateurs (KPI)", "Segmentation clients (RFM, cohortes)", "Analyse coût / bénéfice et scénarios", "Recommandation chiffrée pour les décideurs", "Documenter les limites d'une analyse"], en: ["Turning a business question into KPIs", "Customer segmentation (RFM, cohorts)", "Cost / benefit and scenario analysis", "Quantified recommendations for decision-makers", "Documenting an analysis's limits"] }, proof: ["retail", "olist", "carburant", "maintenance", "tgv"] },
     { tool: "powerbi", name: "Power BI", items: { fr: ["Power Query", "Modèle en étoile", "DAX (CALCULATE, intelligence temporelle)", "Drill-through, info-bulles, signets", "Publication et actualisation"], en: ["Power Query", "Star schema", "DAX (CALCULATE, time intelligence)", "Drill-through, tooltips, bookmarks", "Publishing and refresh"] }, proof: ["eco2mix", "retail", "velib", "olist"] },
     { tool: "sql", name: "SQL (PostgreSQL)", items: { fr: ["Jointures multi-tables", "CTE", "Fonctions de fenêtre", "Percentiles et agrégations", "Index et EXPLAIN", "Vues"], en: ["Multi-table joins", "CTEs", "Window functions", "Percentiles and aggregations", "Indexes and EXPLAIN", "Views"] }, proof: ["accidents", "dvf", "velib", "olist"] },
     { tool: "python", name: "Python", items: { fr: ["pandas, NumPy", "matplotlib, seaborn", "scikit-learn (bases)", "API et requests", "Jupyter"], en: ["pandas, NumPy", "matplotlib, seaborn", "scikit-learn (basics)", "APIs and requests", "Jupyter"] }, proof: ["air", "maintenance", "velib", "olist"] },
     { tool: "excel", name: "Excel", items: { fr: ["Power Query", "Tableaux croisés dynamiques", "RECHERCHEX, LET, SOMMEPROD", "Scénarios et tables de données", "Tableaux de bord"], en: ["Power Query", "PivotTables", "XLOOKUP, LET, SUMPRODUCT", "Scenarios and data tables", "Dashboards"] }, proof: ["tgv", "carburant", "olist"] },
-    { tool: "cloud", name: "Cloud", items: { fr: ["Azure : SQL Database, Blob Storage, Functions", "AWS : S3, Lambda, Athena", "Git et GitHub"], en: ["Azure: SQL Database, Blob Storage, Functions", "AWS: S3, Lambda, Athena", "Git and GitHub"] }, proof: ["velib", "olist"] },
-    { tool: "iot", name: { fr: "IoT et systèmes cyber-physiques", en: "IoT and cyber-physical systems" }, items: { fr: ["Séries temporelles de capteurs", "Qualité et fiabilité de mesure", "Edge et fog computing", "Protocoles IoT (MQTT)"], en: ["Sensor time series", "Measurement quality and reliability", "Edge and fog computing", "IoT protocols (MQTT)"] }, proof: ["air", "maintenance", "eco2mix"] }
+    { tool: "cloud", name: { fr: "Cloud et données techniques", en: "Cloud and technical data" }, items: { fr: ["Azure : SQL Database, Blob Storage, Functions", "AWS : S3, Lambda, Athena", "Séries temporelles (capteurs, logs, supervision)", "Git et GitHub"], en: ["Azure: SQL Database, Blob Storage, Functions", "AWS: S3, Lambda, Athena", "Time series (sensors, logs, monitoring)", "Git and GitHub"] }, proof: ["velib", "olist", "eco2mix", "air"] }
   ],
 
   method: [

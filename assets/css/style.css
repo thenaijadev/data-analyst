@@ -129,7 +129,7 @@ a{color:inherit}
 .sk{padding:24px;border-radius:18px;background:var(--bg);border:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
 .sk h3{display:flex;align-items:center;gap:10px}
 .sk h3::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--c,var(--dusk))}
-.sk.powerbi{--c:var(--t-powerbi)}.sk.sql{--c:var(--t-sql)}.sk.python{--c:var(--t-python)}.sk.excel{--c:var(--t-excel)}.sk.cloud{--c:#9fc4ff}.sk.iot{--c:#7ee0a5}
+.sk.powerbi{--c:var(--t-powerbi)}.sk.sql{--c:var(--t-sql)}.sk.python{--c:var(--t-python)}.sk.excel{--c:var(--t-excel)}.sk.cloud{--c:#9fc4ff}.sk.biz{--c:#7ee0a5}
 .sk ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;color:#e9dcec;font-size:15px}
 .sk li{padding-left:16px;position:relative}
 .sk li::before{content:"";position:absolute;left:0;top:.7em;width:6px;height:1px;background:var(--muted)}

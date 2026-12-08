@@ -9,21 +9,21 @@ const I18N = {
   fr: {
     skip: "Aller aux projets",
     'nav.projects': "Projets", 'nav.skills': "Compétences", 'nav.method': "Méthode", 'nav.path': "Parcours", 'nav.contact': "Contact",
-    'stage.raw': "Signal brut", 'stage.clean': "Nettoyage", 'stage.model': "Analyse", 'stage.decide': "Décision",
-    'hero.role': "Data Analyst · IA et IoT", 'hero.avail': "Stage de Master 1", 'hero.from': "dès",
-    'hero.thesis': "Les systèmes cyber-physiques produisent des flux de données continus. Je les transforme en décisions claires, avec Power BI, SQL, Python et Excel.",
+    'stage.raw': "Données brutes", 'stage.clean': "Nettoyage", 'stage.model': "Analyse", 'stage.decide': "Décision",
+    'hero.role': "Data & Business Analyst", 'hero.avail': "Stage de Master 1", 'hero.from': "dès",
+    'hero.thesis': "Je pars d'une question métier, je fiabilise les chiffres et je livre une décision claire : tableau de bord, analyse ou recommandation, avec Power BI, SQL, Python et Excel.",
     'hero.cta1': "Voir les 10 études de cas", 'hero.cta2': "Télécharger mon CV",
-    'facts.h': "En bref", 'facts.look': "Je cherche", 'facts.lookv': "Stage data analyst ou BI, convention de stage fournie",
-    'facts.when': "Disponibilité", 'facts.where': "Lieu", 'facts.school': "Formation", 'facts.schoolv': "Master Informatique CPS² (IA et IoT), Université Jean Monnet",
+    'facts.h': "En bref", 'facts.look': "Je cherche", 'facts.lookv': "Stage data analyst, business analyst ou BI, convention de stage fournie",
+    'facts.when': "Disponibilité", 'facts.where': "Lieu", 'facts.school': "Formation", 'facts.schoolv': "Master Informatique (IA et IoT), Université Jean Monnet",
     'facts.cloud': "Cloud", 'facts.cloudv': "Azure AZ-104 · AWS Solutions Architect", 'facts.lang': "Langues",
     'proj.h': "Dix études de cas sur des données publiques réelles",
     'proj.lede': "Chaque projet part d'une question métier, documente ses données et ses limites, et se termine par une recommandation. Ouvrez une carte pour lire l'étude complète.",
     'sk.h': "Compétences, avec la preuve", 'sk.lede': "Chaque compétence renvoie aux projets où elle est utilisée.",
     'me.h': "Ma méthode, du besoin à la décision", 'me.lede': "Les mêmes cinq étapes dans chaque projet, pour que le résultat soit juste et utile.",
     'me.checks': "Ce que je vérifie avant de livrer un chiffre",
-    'pa.h': "Pourquoi la donnée",
-    'pa.p1': "Mon master porte sur les systèmes cyber-physiques : capteurs, objets connectés, réseaux électriques, usines. Ces systèmes produisent des données en continu, souvent bruitées et incomplètes. Ce qui m'intéresse, c'est l'étape d'après : nettoyer ces données, les analyser et en tirer une décision qu'un responsable peut appliquer.",
-    'pa.p2': "Ingénieur électronicien de formation, j'ai été développeur mobile pendant deux ans (SQLite, Firestore), puis ingénieur infrastructure cloud pendant un an (supervision, logs, automatisation en Python). Je sais donc où vivent les données en entreprise et comment elles circulent. Mes certifications Azure (AZ-104) et AWS (Solutions Architect) me servent aujourd'hui à faire de l'analyse dans le cloud, de la collecte au tableau de bord.",
+    'pa.h': "Pourquoi l'analyse de données",
+    'pa.p1': "Ce qui me motive, c'est le moment où un chiffre change une décision : quels clients relancer, quel produit mettre en avant, où envoyer une équipe. Je pars toujours de la question métier, puis je trouve les données, je les nettoie, je les analyse et je présente le résultat pour qu'un responsable puisse agir. Mes projets couvrent le commerce, l'immobilier, le transport, l'énergie et l'industrie.",
+    'pa.p2': "Mon parcours m'a appris d'où viennent les données : ingénieur électronicien de formation, développeur mobile pendant deux ans (SQLite, Firestore), puis ingénieur infrastructure cloud pendant un an (supervision, logs, automatisation en Python). Mon master en IA et IoT y ajoute l'habitude des données volumineuses et imparfaites, et mes certifications Azure (AZ-104) et AWS (Solutions Architect) me permettent de mener une analyse dans le cloud, de la collecte au tableau de bord.",
     'pa.edu': "Formation", 'pa.exp': "Expérience", 'pa.cert': "Certifications", 'pa.lang': "Langues",
     'co.h': "Parlons de votre prochain projet data", 'co.lede': "Disponible pour un stage de M1 (avril – septembre 2027), puis un stage de fin d'études (dès janvier 2028). Je réponds sous 24 heures.",
     'co.copy': "Copier l'adresse", 'co.li': "LinkedIn", 'co.gh': "GitHub", 'co.cv': "CV (PDF)",
@@ -45,21 +45,21 @@ const I18N = {
   en: {
     skip: "Skip to projects",
     'nav.projects': "Projects", 'nav.skills': "Skills", 'nav.method': "Method", 'nav.path': "Background", 'nav.contact': "Contact",
-    'stage.raw': "Raw signal", 'stage.clean': "Cleaning", 'stage.model': "Analysis", 'stage.decide': "Decision",
-    'hero.role': "Data Analyst · AI and IoT", 'hero.avail': "Master's (M1) internship", 'hero.from': "from",
-    'hero.thesis': "Cyber-physical systems produce continuous streams of data. I turn them into clear decisions with Power BI, SQL, Python and Excel.",
+    'stage.raw': "Raw data", 'stage.clean': "Cleaning", 'stage.model': "Analysis", 'stage.decide': "Decision",
+    'hero.role': "Data & Business Analyst", 'hero.avail': "Master's (M1) internship", 'hero.from': "from",
+    'hero.thesis': "I start from a business question, make the numbers reliable and deliver a clear decision: a dashboard, an analysis or a recommendation, with Power BI, SQL, Python and Excel.",
     'hero.cta1': "See the 10 case studies", 'hero.cta2': "Download my CV",
-    'facts.h': "At a glance", 'facts.look': "Looking for", 'facts.lookv': "Data analyst or BI internship, with a French internship agreement",
-    'facts.when': "Availability", 'facts.where': "Location", 'facts.school': "Education", 'facts.schoolv': "Master's in Computer Science, CPS² (AI and IoT), Université Jean Monnet",
+    'facts.h': "At a glance", 'facts.look': "Looking for", 'facts.lookv': "Data analyst, business analyst or BI internship, with a French internship agreement",
+    'facts.when': "Availability", 'facts.where': "Location", 'facts.school': "Education", 'facts.schoolv': "Master's in Computer Science (AI and IoT), Université Jean Monnet",
     'facts.cloud': "Cloud", 'facts.cloudv': "Azure AZ-104 · AWS Solutions Architect", 'facts.lang': "Languages",
     'proj.h': "Ten case studies on real public data",
     'proj.lede': "Each project starts from a business question, documents its data and limits, and ends with a recommendation. Open a card to read the full case study.",
     'sk.h': "Skills, with proof", 'sk.lede': "Every skill links to the projects where it is used.",
     'me.h': "My method, from request to decision", 'me.lede': "The same five steps in every project, so the result is both correct and useful.",
     'me.checks': "What I check before I hand over a number",
-    'pa.h': "Why data",
-    'pa.p1': "My master's is about cyber-physical systems: sensors, connected devices, power grids, factories. These systems produce data continuously, often noisy and incomplete. What interests me is the next step: cleaning that data, analysing it and turning it into a decision a manager can act on.",
-    'pa.p2': "I trained as an electronic engineer, then spent two years as a mobile developer (SQLite, Firestore) and a year as a cloud infrastructure engineer (monitoring, logs, Python automation). So I know where data lives in a company and how it moves. I now use my Azure (AZ-104) and AWS (Solutions Architect) certifications to do analytics in the cloud, from collection to dashboard.",
+    'pa.h': "Why data analysis",
+    'pa.p1': "What drives me is the moment a number changes a decision: which customers to win back, which product to push, where to send a team. I always start from the business question, then find the data, clean it, analyse it and present the result so a manager can act on it. My projects cover retail, real estate, transport, energy and industry.",
+    'pa.p2': "My background taught me where data comes from: I trained as an electronic engineer, spent two years as a mobile developer (SQLite, Firestore), then a year as a cloud infrastructure engineer (monitoring, logs, Python automation). My master's in AI and IoT adds experience with large, imperfect datasets, and my Azure (AZ-104) and AWS (Solutions Architect) certifications let me run an analysis in the cloud, from collection to dashboard.",
     'pa.edu': "Education", 'pa.exp': "Experience", 'pa.cert': "Certifications", 'pa.lang': "Languages",
     'co.h': "Let's talk about your next data project", 'co.lede': "Available for an M1 internship (April – September 2027), then an end-of-studies internship (from January 2028). I reply within 24 hours.",
     'co.copy': "Copy address", 'co.li': "LinkedIn", 'co.gh': "GitHub", 'co.cv': "CV (PDF)",
@@ -97,7 +97,8 @@ const T = v => {
 const plain = v => String(L(v)).replace('TODO:', '');
 const url = v => { v = L(v); return (!v || String(v).includes('TODO')) ? '#' : v; };
 const t = k => I18N[lang][k] ?? I18N.fr[k] ?? k;
-const projects = () => S.projects.filter(p => !(S.hideUnfinished && !p.done));
+const rank = p => { const i = (S.order || []).indexOf(p.id); return i < 0 ? 999 : i; };
+const projects = () => S.projects.filter(p => !(S.hideUnfinished && !p.done)).sort((a, b) => rank(a) - rank(b));
 const pById = id => S.projects.find(p => p.id === id);
 
 /* ---------- seeded decorative charts for cards ---------- */
@@ -180,7 +181,7 @@ function renderProfile() {
   $('#li-link').href = url(P.linkedin); $('#gh-link').href = url(P.github);
   $('#cv-link').href = $('#cv-hero').href = L(P.cv);
   if (!String(P.phone).includes('TODO') || S.draft) $('.phone').innerHTML = T(P.phone); else $('.phone').textContent = '';
-  document.title = `${nm} · Data Analyst`;
+  document.title = `${nm} · Data & Business Analyst`;
 }
 function renderDraft() {
   const bar = $('#draftbar'); document.body.classList.toggle('draft', !!S.draft);
